@@ -10,10 +10,6 @@ _Требуется на сервере и клиенте_
  
   - Использование любой виртуальной валюты, поддерживаемой Oxygen
   
-### Управление
-
-Информация: [link](https://github.com/AustereTony-MCMods/Oxygen-Shop/wiki/Management-RU)
-  
 ### Навигация
 
 [Конфигурация](https://github.com/AustereTony-MCMods/Oxygen-Shop/wiki/Configuration-RU)
