@@ -1,4 +1,4 @@
-# Oxygen: Trade Commands
+# Oxygen: Shop Commands
 
 Module commands are registered as arguments to the Core commands: "/oxygenc", "/oxygens" and "/oxygenop".
 
