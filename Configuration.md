@@ -30,7 +30,6 @@ Parameters:
    - "enable_trade_menu_access_clientside" - [boolean] (synchronized) - allow the client to open the trading menu
 
     The value of this parameter determines the access rules in the trade menu. If "true", then the player will be able to open the menu in the usual way and make any operations. If "false", then opening the menu for the player will be possible only with chat command and the timeout for operations will be used.
-
   - "enable_shop_management" [boolean] - permission to edit shop offers during the game
 
   - "shop_item_receiving_mode" [int] - defines the method of getting purchased items
