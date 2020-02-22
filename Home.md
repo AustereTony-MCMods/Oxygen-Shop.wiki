@@ -11,6 +11,10 @@ _Required on server and client_
   - Selling blocks and items
  
   - Using any digital currency supported by Oxygen
+
+### Management
+
+Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Shop/wiki/Management)
   
 ### Navigation
 
