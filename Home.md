@@ -12,7 +12,7 @@ _Required on server and client_
  
   - Using any digital currency supported by Oxygen
 
-### Management
+### Shop Management
 
 Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Shop/wiki/Management)
   
