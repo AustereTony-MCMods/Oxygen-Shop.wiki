@@ -5,4 +5,3 @@
 Привилегии, добавляемые Shop:
 
  - "shop:shopAccess" [id - 1500, type - BOOLEAN] - возможность доступа в меню магазина
- - "shop:shopManagement" [id - 1501, type - BOOLEAN] - возможность редактировать сделки
