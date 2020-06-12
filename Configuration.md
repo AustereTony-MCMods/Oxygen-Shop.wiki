@@ -27,7 +27,7 @@ Parameters:
 
   - "enable_shop_access" [boolean] (synchronized) - defines default access to the shop for all players
 
-  - "enable_shop_menu_access_clientside" - [boolean] (synchronized) - allow the client to open the trading menu
+  - "enable_shop_menu_access_clientside" - [boolean] (synchronized) - allow the client to open the store menu
 
     The value of this parameter determines the access rules in the trade menu. If "true", then the player will be able to open the menu in the usual way and make any operations. If "false", then opening the menu for the player will be possible only with chat command and the timeout for operations will be used.
 
